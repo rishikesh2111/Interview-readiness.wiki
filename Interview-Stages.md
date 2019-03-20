@@ -4,10 +4,10 @@
 * HakerRank type question, To solve one or two question
 * Creating one project using spring boot and microservice capability with H2 database and crud operation and spring security, File upload etc.
 * Technical Discussion: F2F question from java 
-1.     Concurrency
-2.     Java 8(lambda, Stram, NIO etc)
-3.     SOLID design principle
-4.     Design Pattern(Creational, Behavioural) ex, singleton, factory, builder
-5.     Java feature(IO, Polymorphism)
+       1.     Concurrency
+       2.     Java 8(lambda, Stram, NIO etc)
+       3.     SOLID design principle
+       4.     Design Pattern(Creational, Behavioural) ex, singleton, factory, builder
+       5.     Core Java(IO, Polymorphism)
 * Managerial Discussion: (Techno managerial discussion) - Agile methodology and basic project structure.
 * HR Discussion: Salary Expectation
